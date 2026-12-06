@@ -1,0 +1,6542 @@
+{
+ "country": "AU",
+ "formulas": [
+  {
+   "brand": "Arfum",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0001",
+   "kind": "detergent",
+   "maker": "Whealthfields Lohmann",
+   "name": "Arfum 5 In 1 Laundry Capsules Eternal",
+   "sources": [
+    "https://arfum.com.au/eternal"
+   ]
+  },
+  {
+   "brand": "Arfum",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0002",
+   "kind": "detergent",
+   "maker": "Whealthfields Lohmann",
+   "name": "Arfum Laundry Capsules Amore",
+   "sources": [
+    "https://arfum.com.au/amore"
+   ]
+  },
+  {
+   "brand": "Arfum",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0003",
+   "kind": "detergent",
+   "maker": "Whealthfields Lohmann",
+   "name": "Arfum Laundry Detergent Liquid Beautiful Life",
+   "sources": []
+  },
+  {
+   "brand": "Arfum",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0004",
+   "kind": "detergent",
+   "maker": "Whealthfields Lohmann",
+   "name": "Arfum Oxi Freshness Laundry Detergent Oud Bergamot",
+   "sources": []
+  },
+  {
+   "brand": "Arfum",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0005",
+   "kind": "scentBooster",
+   "maker": "Whealthfields Lohmann",
+   "name": "Arfum In Wash Scent Booster Marine Breeze",
+   "sources": []
+  },
+  {
+   "brand": "Arfum",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0006",
+   "kind": "scentBooster",
+   "maker": "Whealthfields Lohmann",
+   "name": "Arfum In Wash Scent Booster Pink Love",
+   "sources": []
+  },
+  {
+   "brand": "Arfum",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0007",
+   "kind": "detergent",
+   "maker": "Whealthfields Lohmann",
+   "name": "Arfum Oxi Freshness Laundry Detergent Oud Rose",
+   "sources": []
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0008",
+   "kind": "detergent",
+   "name": "Biozet Attack Power Capsule Eliminator 8-In-1 Clean",
+   "sources": [
+    "https://biozetattack.com.au/biozet-attack-eliminator/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0009",
+   "kind": "detergent",
+   "name": "Biozet Attack Power Capsule 8-In-1 Clean",
+   "sources": [
+    "https://biozetattack.com.au/biozet-attack/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0010",
+   "kind": "detergent",
+   "name": "Biozet Attack Attack Laundry Liquid Detergent",
+   "sources": [
+    "https://www.igashop.com.au/product/biozet-attack-front-top-loader-regular-laundry-liquid-595212"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0011",
+   "kind": "detergent",
+   "name": "Biozet Attack Attack Eliminator Liquid Refill",
+   "sources": [
+    "https://biozetattack.com.au/biozet-attack-eliminator/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0012",
+   "kind": "detergent",
+   "name": "Biozet Attack Liquid Plus Eliminator",
+   "sources": [
+    "https://biozetattack.com.au/biozet-attack-eliminator/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0013",
+   "kind": "detergent",
+   "name": "Biozet Attack Powder Plus Eliminator",
+   "sources": [
+    "https://biozetattack.com.au/biozet-attack-eliminator/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0014",
+   "kind": "detergent",
+   "name": "Biozet Attack Attack Front & Top Loader Laundry Powder",
+   "sources": [
+    "https://biozetattack.com.au/biozet-attack/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0015",
+   "kind": "detergent",
+   "name": "Biozet Attack Attack Front & Top Loader Regular Laundry Liquid",
+   "sources": [
+    "https://biozetattack.com.au/biozet-attack/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0016",
+   "kind": "detergent",
+   "name": "Biozet Attack Attack Plus Stain Power",
+   "sources": [
+    "https://biozetattack.com.au/products/biozet-attack-plus-stain-power-liquid/"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0017",
+   "kind": "detergent",
+   "name": "Biozet Attack Liquid Plus Sensitive",
+   "sources": [
+    "https://biozetattack.com.au"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0018",
+   "kind": "detergent",
+   "name": "Biozet Attack Liquid Plus Softener",
+   "sources": [
+    "https://biozetattack.com.au"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0019",
+   "kind": "detergent",
+   "name": "Biozet Attack Powder Plus Softener",
+   "sources": [
+    "https://biozetattack.com.au"
+   ]
+  },
+  {
+   "brand": "Biozet",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0020",
+   "kind": "detergent",
+   "name": "Biozet Attack Attack Liquid With Softener",
+   "sources": [
+    "https://biozetattack.com.au"
+   ]
+  },
+  {
+   "brand": "Bosisto'S",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0021",
+   "kind": "detergent",
+   "name": "Bosisto's Sensitive Laundry Capsules",
+   "sources": []
+  },
+  {
+   "brand": "Bosisto'S",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0022",
+   "kind": "detergent",
+   "name": "Bosisto's Power Plus Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Bosisto'S",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0023",
+   "kind": "detergent",
+   "name": "Bosisto's Sensitive Laundry Powder",
+   "sources": []
+  },
+  {
+   "brand": "Bosisto'S",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0024",
+   "kind": "detergent",
+   "name": "Bosisto's Sensitive Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Canesten",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0025",
+   "kind": "sanitiser",
+   "name": "Canesten Laundry Sanitiser Ocean Breeze",
+   "sources": [
+    "https://www.igashop.com.au/product/canesten-antibacterial-and-antifungal-hygiene-laundry-rinse-lemon-939356"
+   ]
+  },
+  {
+   "brand": "Canesten",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0026",
+   "kind": "sanitiser",
+   "name": "Canesten Laundry Sanitiser Lemon Fresh",
+   "sources": [
+    "https://www.igashop.com.au/product/canesten-antibacterial-and-antifungal-hygiene-laundry-rinse-lemon-939356"
+   ]
+  },
+  {
+   "brand": "Canesten",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0027",
+   "kind": "sanitiser",
+   "name": "Canesten Laundry Hygiene Rinse Lemon",
+   "sources": [
+    "https://www.igashop.com.au/product/canesten-antibacterial-and-antifungal-hygiene-laundry-rinse-lemon-939356"
+   ]
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0028",
+   "kind": "detergent",
+   "name": "Clean Ultimate 3 In 1 Laundry Capsules",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0029",
+   "kind": "detergent",
+   "name": "Clean 5 In 1 Laundry Capsules Tropical Bloom",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0030",
+   "kind": "stainTreatment",
+   "name": "Clean Oxy Action Stain Remover",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0031",
+   "kind": "sanitiser",
+   "name": "Clean Laundry Sanitiser Antibacterial",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0032",
+   "kind": "detergent",
+   "name": "Clean Laundry Liquid Apple Splash",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0033",
+   "kind": "detergent",
+   "name": "Clean Laundry Powder Tropical Bloom",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0034",
+   "kind": "detergent",
+   "name": "Clean Laundry Liquid Tropical Bloom",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0035",
+   "kind": "booster",
+   "name": "Clean Boost Triple Enzyme Power Soaker",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0036",
+   "kind": "detergent",
+   "name": "Clean Ultimate Sensitive Laundry Capsules",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0037",
+   "kind": "booster",
+   "name": "Clean Triple Enzyme Stain Remover Power Soaker",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0038",
+   "kind": "detergent",
+   "name": "Clean Laundry Liquid Fresh Getaway",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0039",
+   "kind": "detergent",
+   "name": "Clean Laundry Powder Fresh Getaway",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0040",
+   "kind": "detergent",
+   "name": "Clean Laundry Powder Lemon Fresh",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0041",
+   "kind": "stainTreatment",
+   "name": "Clean Oil & Grime Stain Remover",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0042",
+   "kind": "detergent",
+   "name": "Clean Ultimate Laundry Liquid Odour Neutraliser",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0043",
+   "kind": "detergent",
+   "name": "Clean Laundry Powder Sensitive",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0044",
+   "kind": "stainTreatment",
+   "name": "Clean Ultimate Stain Remover Spray",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0045",
+   "kind": "booster",
+   "name": "Clean Ultimate Laundry Soaker",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0046",
+   "kind": "stainTreatment",
+   "name": "Clean Laundry Soap",
+   "sources": []
+  },
+  {
+   "brand": "Clean",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0047",
+   "kind": "detergent",
+   "name": "Clean Ultimate Laundry Liquid Tough Stains",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0048",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Liquid With A Touch Of Fabric Softener",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0049",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Capsules Advanced Clean",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0050",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Advanced Clean & Protect Lemon Laundry Liquid",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0051",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Powder Advanced Clean",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0052",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Advanced Clean Laundry Liquid Washing Detergent",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0053",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Advanced Clean & Protect Laundry Liquid",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf",
+    "https://utqjoqcwmwnfonypfhpz.supabase.co/storage/v1/object/public/sds/dosdb-sds-000000000000000000-000000565969-msds-au-en-1780894508133-g8mfqw.pdf"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0054",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Washing liquid capsules",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0055",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Extreme Clean Laundry Capsules",
+   "sources": [
+    "https://www.woolworths.com.au/shop/productdetails/6081230/cold-power-extreme-clean-laundry-capsules"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0056",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Odour Fighter Laundry Capsules",
+   "sources": [
+    "https://www.woolworths.com.au/shop/productdetails/6027825/cold-power-odour-fighter-laundry-capsules"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0057",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Capsules Sensitive",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0058",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power PLUS Extreme Clean Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0059",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Liquid Extreme Clean",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0060",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Liquid Sensitive",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf"
+   ]
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0061",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power PLUS Odour Fighter Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0062",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Liquid Odour Fighter",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0063",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Liquid Lemon Fresh",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0064",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power PLUS Fabric Softener Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Cold Power",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0065",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Cold Power Laundry Powder Sensitive",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053680/6f9c6085af8303edb6a6afc1f9d876ae/data/au-cold-power-ingredients-update-mar-2020-incl-smooth-fresh.pdf"
+   ]
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0066",
+   "kind": "scentBooster",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fragrance Booster Beads Amazon",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0067",
+   "kind": "softener",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Amazon",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0068",
+   "kind": "scentBooster",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fragrance Booster Beads Paris",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0069",
+   "kind": "scentBooster",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fragrance Booster Beads Tahiti",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0070",
+   "kind": "softener",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Sky Blue",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0071",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Liquid Detergent Floral Oasis",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0072",
+   "kind": "softener",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Marrakesh",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0073",
+   "kind": "softener",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Paris",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0074",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Liquid Detergent Pure",
+   "sources": []
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0075",
+   "kind": "softener",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Pure",
+   "sources": [
+    "https://www.igashop.com.au/product/comfort-pure-kind-to-skin-fabric-conditioner-20000004986"
+   ]
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0076",
+   "kind": "softener",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Pure White",
+   "sources": [
+    "https://www.coles.com.au/product/comfort-sensitive-fabric-conditioner-pure-white-900ml-5006252"
+   ]
+  },
+  {
+   "brand": "Comfort",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0077",
+   "kind": "softener",
+   "maker": "Unilever",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Tahiti",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0078",
+   "kind": "odourRinse",
+   "name": "Cuddly Refresh Fabric Odour Rinse Active Clean",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0079",
+   "kind": "softener",
+   "name": "Cuddly Fabric Conditioner Concentrate Antibacterial Care & Protect",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0080",
+   "kind": "softener",
+   "name": "Cuddly Ultra Fabric Softener Aroma Intense Rose",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0081",
+   "kind": "scentBooster",
+   "name": "Cuddly In Wash Laundry Scent Booster Beads Coco Cuddles",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0082",
+   "kind": "scentBooster",
+   "name": "Cuddly In Wash Laundry Scent Booster Beads Sunshine Fresh",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0083",
+   "kind": "softener",
+   "name": "Cuddly Fabric Conditioner Concentrate Japanese Cherry Blossom",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0084",
+   "kind": "softener",
+   "name": "Cuddly Fabric Conditioner Concentrate Complete Care Ocean Wave",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0085",
+   "kind": "softener",
+   "name": "Cuddly Fabric Conditioner Concentrate Complete Care Wild Rose",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0086",
+   "kind": "softener",
+   "name": "Cuddly Fabric Conditioner Concentrate Refill Sachet Classic Fresh",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0087",
+   "kind": "softener",
+   "name": "Cuddly Fabric Conditioner Concentrate White Lily & French Vanilla",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0088",
+   "kind": "odourRinse",
+   "name": "Cuddly Refresh Fabric Odour Rinse Ocean Fresh",
+   "sources": []
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0089",
+   "kind": "softener",
+   "name": "Cuddly Fabric Conditioner Sunshine Fresh",
+   "sources": [
+    "https://www.igashop.com.au/product/cuddly-fabric-softener-ultra-sunshine-fresh-29782"
+   ]
+  },
+  {
+   "brand": "Cuddly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0090",
+   "kind": "softener",
+   "name": "Cuddly Ultra Fabric Softener Sensitive",
+   "sources": [
+    "https://www.igashop.com.au/product/cuddly-fabric-softener-ultra-sensitive-31886"
+   ]
+  },
+  {
+   "brand": "Dr",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0091",
+   "kind": "booster",
+   "name": "Dr Beckmann Glowhite Ultra x",
+   "sources": [
+    "https://www.woolworths.com.au/shop/productdetails/655411/dr-beckmann-glowhite-ultra"
+   ]
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0092",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Laundry Capsules 7 In 1 Action",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053676/fd75c039a6f1b8b4d83389182d2f4320/data/dynamo-ingredients-update-march-2020.pdf"
+   ]
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0093",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Laundry Liquid 7 In 1 Action",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053676/fd75c039a6f1b8b4d83389182d2f4320/data/dynamo-ingredients-update-march-2020.pdf"
+   ]
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0094",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional 7 IN 1 Laundry Discs",
+   "sources": []
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0095",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Laundry Capsules Oxi",
+   "sources": []
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0096",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Laundry Capsules Odour Eliminator",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053676/fd75c039a6f1b8b4d83389182d2f4320/data/dynamo-ingredients-update-march-2020.pdf"
+   ]
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0097",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Odour Eliminating Laundry Liquid",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053676/fd75c039a6f1b8b4d83389182d2f4320/data/dynamo-ingredients-update-march-2020.pdf"
+   ]
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0098",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Oxiplus Deep Clean Laundry Liquid",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053676/fd75c039a6f1b8b4d83389182d2f4320/data/dynamo-ingredients-update-march-2020.pdf"
+   ]
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0099",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Laundry Liquid Clean & Fresh Machine",
+   "sources": []
+  },
+  {
+   "brand": "Dynamo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0100",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Dynamo Professional Laundry Liquid Oxi Plus",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1053676/fd75c039a6f1b8b4d83389182d2f4320/data/dynamo-ingredients-update-march-2020.pdf"
+   ]
+  },
+  {
+   "brand": "Earth Choice",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0101",
+   "kind": "detergent",
+   "name": "Earth Choice Front Loader Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Earth Choice",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0102",
+   "kind": "detergent",
+   "name": "Earth Choice Front Loader Laundry Powder",
+   "sources": []
+  },
+  {
+   "brand": "Earth Choice",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0103",
+   "kind": "detergent",
+   "name": "Earth Choice Top & Front Loader",
+   "sources": []
+  },
+  {
+   "brand": "Earth Choice",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0104",
+   "kind": "softener",
+   "name": "Earth Choice Fabric Softener",
+   "sources": []
+  },
+  {
+   "brand": "Earth Choice",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "yes"
+   },
+   "id": "AU0105",
+   "kind": "detergent",
+   "name": "Earth Choice Wool Wash",
+   "sources": [
+    "maker's product name (sold as a wool wash)"
+   ]
+  },
+  {
+   "brand": "Earth Choice",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "yes"
+   },
+   "id": "AU0106",
+   "kind": "detergent",
+   "name": "Earth Choice Wool & Delicates Essentials Eucalyptus Fresh",
+   "sources": [
+    "maker's product name (sold as a wool wash)"
+   ]
+  },
+  {
+   "brand": "Earth Rescue",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0107",
+   "kind": "detergent",
+   "name": "Earth Rescue Laundry Detergent Sheets Fresh Linen",
+   "sources": []
+  },
+  {
+   "brand": "Earthwise",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0108",
+   "kind": "detergent",
+   "name": "Earthwise 3 In 1 Laundry Capsules Orange & Eucalyptus",
+   "sources": []
+  },
+  {
+   "brand": "Earthwise",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0109",
+   "kind": "detergent",
+   "name": "Earthwise Laundry Liquid Orange & Eucalyptus",
+   "sources": []
+  },
+  {
+   "brand": "Earthwise",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0110",
+   "kind": "detergent",
+   "name": "Earthwise Frangipani Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Earthwise",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0111",
+   "kind": "detergent",
+   "name": "Earthwise Laundry Liquid Sensitive",
+   "sources": []
+  },
+  {
+   "brand": "Ecostore",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0112",
+   "kind": "detergent",
+   "name": "Ecostore Laundry Capsules Wild Lily & Jasmine",
+   "sources": []
+  },
+  {
+   "brand": "Ecostore",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0113",
+   "kind": "detergent",
+   "name": "Ecostore Ultrapower Laundry Liquid Detergent Citrus Fresh",
+   "sources": []
+  },
+  {
+   "brand": "Ecostore",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0114",
+   "kind": "detergent",
+   "name": "Ecostore Laundry Liquid Eucalyptus",
+   "sources": []
+  },
+  {
+   "brand": "Ecostore",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0115",
+   "kind": "detergent",
+   "name": "Ecostore Ultra Sensitive Fragrance Free Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Ecostore",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0116",
+   "kind": "detergent",
+   "name": "Ecostore Laundry Liquid Geranium & Orange",
+   "sources": []
+  },
+  {
+   "brand": "Ecostore",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0117",
+   "kind": "detergent",
+   "name": "Ecostore Laundry Powder Lemon",
+   "sources": []
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0118",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Gold Absolute Laundry Liquid",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0119",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Gold Absolute Laundry Washing Powder",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0120",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Fresh Blossom Triple Capsules",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0121",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Laundry Liquid Fresh Blossoms",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0122",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Fresh Blossoms Laundry Washing Powder",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0123",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Spice Desire Laundry Capsules",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0124",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Intense Fresh Odour Control Laundry Liquid",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0125",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Fresh Frangipani Laundry Liquid",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0126",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Fresh Frangipani Laundry Washing Powder",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fab",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0127",
+   "kind": "detergent",
+   "maker": "Henkel",
+   "name": "Fab Sublime Velvet Laundry Washing Powder",
+   "sources": [
+    "https://www.henkel.com/resource/blob/1101912/51997289d32fda1e02251114e153c235/data/fab-ingred-list-aug-2022.pdf"
+   ]
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0128",
+   "kind": "scentBooster",
+   "name": "Fluffy In Wash Laundry Scent Booster Beads Spice Allure",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0129",
+   "kind": "softener",
+   "name": "Fluffy Fabric Conditioner Concentrate Spice Allure",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0130",
+   "kind": "scentBooster",
+   "name": "Fluffy In Wash Laundry Booster Beads Blue Amber & Bergamot",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0131",
+   "kind": "softener",
+   "name": "Fluffy Fabric Conditioner Concentrate Blue Amber & Bergamot",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0132",
+   "kind": "scentBooster",
+   "name": "Fluffy In Wash Laundry Scent Booster Beads Cloud Nine",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0133",
+   "kind": "scentBooster",
+   "name": "Fluffy In Wash Laundry Booster Beads Sandalwood & Coconut",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0134",
+   "kind": "softener",
+   "name": "Fluffy Fabric Conditioner Summer Breeze",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0135",
+   "kind": "softener",
+   "name": "Fluffy Fabric Conditioner Concentrate Sandalwood & Coconut",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0136",
+   "kind": "softener",
+   "name": "Fluffy Fabric Softener Concentrate Vanilla & Coconut",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0137",
+   "kind": "dryerSheet",
+   "name": "Fluffy Fabric Softener Dryer Sheets F/Flowers",
+   "sources": []
+  },
+  {
+   "brand": "Fluffy",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0138",
+   "kind": "softener",
+   "name": "Fluffy Fabric Conditioner Concentrate Lotus & Sea Minerals",
+   "sources": []
+  },
+  {
+   "brand": "Henkel",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0139",
+   "kind": "booster",
+   "maker": "Henkel",
+   "name": "Super Power Stain Remover Soaker",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Henkel",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0140",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Super Power Stain Remover Spray",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Huggie",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0141",
+   "kind": "softener",
+   "name": "Huggie Fabric Softener Classic Blue",
+   "sources": []
+  },
+  {
+   "brand": "Ka",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0142",
+   "kind": "detergent",
+   "maker": "Whealthfields Lohmann",
+   "name": "Ka Pod 4 In 1 Anti Dust Mites Laundry Capsules",
+   "sources": []
+  },
+  {
+   "brand": "Ka",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0143",
+   "kind": "detergent",
+   "maker": "Whealthfields Lohmann",
+   "name": "Ka Pod 4 In 1 Antibacterial Laundry Capsules",
+   "sources": []
+  },
+  {
+   "brand": "Lectric",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0144",
+   "kind": "booster",
+   "name": "Lectric Inwash & Soaker Washing Soda",
+   "sources": [
+    "https://www.milkrun.com/product/263093/lectric-inwash-soaker-washing-soda-1kg"
+   ]
+  },
+  {
+   "brand": "Lucent",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0145",
+   "kind": "detergent",
+   "name": "Lucent Globe Laundry Detergent Sheets Ocean Breeze",
+   "sources": []
+  },
+  {
+   "brand": "Lucent",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0146",
+   "kind": "detergent",
+   "name": "Lucent Globe Laundry Detergent Sheets Strawberries & Cream",
+   "sources": []
+  },
+  {
+   "brand": "Lucent",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0147",
+   "kind": "detergent",
+   "name": "Lucent Globe Laundry Detergent Sheets Vanilla Lavender",
+   "sources": []
+  },
+  {
+   "brand": "Magic",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0148",
+   "kind": "stainTreatment",
+   "name": "Magic Stain Remover",
+   "sources": [
+    "https://australianmade.com.au/licensees/rubbedin/magic-stain-remover-spray"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0149",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Expert Laundry Capsules 3 In 1 Odour Eliminator",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/ultimate-capsules/expert-odour-3in1.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0150",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Ultimate Sensitive 3in1 Laundry Detergent Capsules",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/ultimate-capsules/sensitive-3in1.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0151",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Ultimate 3 in 1 Laundry Detergent Capsules",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/ultimate-capsules/3in1.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0152",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Expert Odour Eliminator Laundry Liquid Detergent 40 Wash",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/ultimate-liquids/odour-eliminator-laundry-liquid.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0153",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Active Clean Laundry Liquid Capsules Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/3-in-1-capsules/active-clean.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0154",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Active Clean Laundry Liquid Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/liquid-detergent/active-clean.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0155",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Active Clean Laundry Powder Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/powders/active-clean.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "yes",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0156",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Touch Of Comfort Laundry Liquid Capsules Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/3-in-1-capsules/touch-of-comfort.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0157",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Sensitive Laundry Liquid Capsules Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/3-in-1-capsules/sensitive.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0158",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Expert Wonder Wash Laundry Liquid Speed Clean",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/wonder-wash-speed-clean.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "yes",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0159",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Touch Of Comfort Laundry Liquid Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/liquid-detergent/touch-of-comfort.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0160",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Expert Wonder Wash Laundry Detergent Dazzling White",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/wonder-wash.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0161",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Expert Wonder Wash Laundry Liquid Odour Refresh",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/wonder-wash-odour-refresh-1.18L.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0162",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Expert Wonder Wash Liquid Sensitive",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/wonder-wash.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0163",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Scents Laundry Liquid Floral Top Loader Floral",
+   "sources": []
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0164",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Scents Laundry Liquid Tropical Moment",
+   "sources": []
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0165",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Sensitive Laundry Powder Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/powders/sensitive.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "yes",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0166",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Ultimate Laundry Detergent Powder",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/ultimate-powders/laundry-powder.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0167",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Sensitive Laundry Liquid",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/liquid-detergent/sensitive.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0168",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Ultimate Sensitive Laundry Liquid Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/ultimate-liquids/sensitive-laundry-liquid.html"
+   ]
+  },
+  {
+   "brand": "Omo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "yes",
+    "oxygenBleach": "no",
+    "sensitive": "no",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0169",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "OMO Ultimate Liquid Laundry Detergent",
+   "sources": [
+    "https://www.omo.com/au/laundry/detergent/ultimate-liquids/laundry-liquid.html"
+   ]
+  },
+  {
+   "brand": "Pine",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0170",
+   "kind": "sanitiser",
+   "name": "Pine O Cleen Laundry Sanitiser Odour Active",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=40"
+   ]
+  },
+  {
+   "brand": "Pine",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0171",
+   "kind": "sanitiser",
+   "name": "Pine O Cleen Laundry Sanitiser Fresh Cotton",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=40"
+   ]
+  },
+  {
+   "brand": "Pine",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0172",
+   "kind": "sanitiser",
+   "name": "Pine O Cleen Platinum Laundry Sanitiser Floral",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=40"
+   ]
+  },
+  {
+   "brand": "Pine",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0173",
+   "kind": "sanitiser",
+   "name": "Pine O Cleen Platinum Laundry Sanitiser Fresh",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=40"
+   ]
+  },
+  {
+   "brand": "Preen",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0174",
+   "kind": "stainTreatment",
+   "maker": "Reckitt",
+   "name": "Preen Oxi Action Gold Ultra Power Stain Remover Spray",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Purity",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "no",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0175",
+   "kind": "detergent",
+   "name": "Purity Laundry Liquid Sensitive",
+   "sources": [
+    "https://amama.com.au/purity-sensitive-laundry-liquid-2-litres",
+    "https://nz.milkrun.com/product/88870/purity-sensitive-laundry-liquid-2l"
+   ]
+  },
+  {
+   "brand": "Purity",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0176",
+   "kind": "softener",
+   "name": "Purity Sensitive Fabric Softener",
+   "sources": []
+  },
+  {
+   "brand": "PZ Cussons",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0177",
+   "kind": "detergent",
+   "name": "All-in-One Mixed Colours Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "no",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0178",
+   "kind": "detergent",
+   "name": "Radiant Laundry Capsules Active Clean",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-active-clean-laundry-capsules/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "no",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0179",
+   "kind": "detergent",
+   "name": "Radiant Mixed Colour Laundry Capsules",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-mixed-colour-laundry-capsules/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0180",
+   "kind": "detergent",
+   "name": "Radiant Advanced+ Cleans & Softens 5- In-1 Laundry Detergent Powder",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-advanced-cleans-softens-5-in-1-laundry-detergent-powder/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0181",
+   "kind": "detergent",
+   "name": "Radiant Advanced+ Cleans & Softens 5- In-1 Laundry Liquid Detergent",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-plus-softener-laundry-liquid-detergent/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0182",
+   "kind": "detergent",
+   "name": "Radiant Advanced Odour Eliminator 6-In-1",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-advanced-odour-eliminator-6-in-1-laundry-liquid-detergent/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0183",
+   "kind": "detergent",
+   "name": "Radiant Advanced+ Cold Water 6-in-1 Laundry Liquid Detergent",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-advanced-cold-water-6-in-1-laundry-liquid-detergent/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "no",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0184",
+   "kind": "detergent",
+   "name": "Radiant Advanced Stain Lifter Capsules",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-advanced-stain-lifter-capsules/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0185",
+   "kind": "detergent",
+   "name": "Radiant Advanced+ Ultra Power Laundry Detergent Washing Powder",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-advanced-ultra-power-laundry-detergent-washing-powder/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0186",
+   "kind": "detergent",
+   "name": "Radiant Advanced+ Ultra Power Laundry Liquid Detergent",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-advanced-ultra-power-laundry-liquid-detergent/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0187",
+   "kind": "detergent",
+   "name": "Radiant Laundry Powder All-in-one Mixed Colours",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-mixed-colours-laundry-powder-detergent/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0188",
+   "kind": "detergent",
+   "name": "Radiant Blacks & Darks Laundry Liquid Detergent Black Wash",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-blacks-darks-laundry-liquid-detergent/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0189",
+   "kind": "detergent",
+   "name": "Radiant Laundry Powder Brightens Whites Or Colours",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-whites-or-colours-laundry-powder-detergent/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0190",
+   "kind": "detergent",
+   "name": "Radiant Mixed Colours Laundry Liquid Detergent",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-mixed-colours-laundry-liquid-detergent-1l/"
+   ]
+  },
+  {
+   "brand": "Radiant",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0191",
+   "kind": "detergent",
+   "name": "Radiant Whites & Colours Laundry Liquid Refill",
+   "sources": [
+    "https://www.radiantlaundry.com.au/product/radiant-whites-or-colours-laundry-liquid-detergent/"
+   ]
+  },
+  {
+   "brand": "Resolv",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0192",
+   "kind": "scentBooster",
+   "name": "Resolv Laundry In-Wash Scent Booster",
+   "sources": []
+  },
+  {
+   "brand": "Resolv",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0193",
+   "kind": "detergent",
+   "name": "Resolv Laundry Detergent Sheets Fresh Ocean",
+   "sources": []
+  },
+  {
+   "brand": "Restor",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0194",
+   "kind": "detergent",
+   "name": "Restor Concentrated Laundry Detergent Sheets Fresh Linen",
+   "sources": []
+  },
+  {
+   "brand": "Restor",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0195",
+   "kind": "detergent",
+   "name": "Restor Sensitive Pre-Measured Laundry Detergent Sheets",
+   "sources": []
+  },
+  {
+   "brand": "Restor",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0196",
+   "kind": "detergent",
+   "name": "Restor Concentrated Laundry Detergent Sheets Tropical",
+   "sources": []
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0197",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Sard Oils & Grime Expert Action Stain Remover Spray",
+   "sources": []
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0198",
+   "kind": "sanitiser",
+   "maker": "Henkel",
+   "name": "Sard Antibacterial Laundry Sanitiser",
+   "sources": []
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0199",
+   "kind": "booster",
+   "maker": "Henkel",
+   "name": "Sard Whiter & Brighter Stain Remover Powder",
+   "sources": []
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0200",
+   "kind": "colourCatcher",
+   "maker": "Henkel",
+   "name": "Sard Colour Catcher Laundry Protection Sheets",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0201",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Sard Oil & Grime Stain Remover",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "yes",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0202",
+   "kind": "booster",
+   "maker": "Henkel",
+   "name": "Sard Super Power Stain Remover Powder",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0203",
+   "kind": "booster",
+   "maker": "Henkel",
+   "name": "Sard Power Stain Remover Powder",
+   "sources": []
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0204",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Sard Power Stain Remover Spray",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0205",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Sard Super Power Stain Remover Spray",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0206",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Sard Power Stain Remover Stick",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0207",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Sard Power Spray",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sard",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "no",
+    "enzymes": "no",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "no",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0208",
+   "kind": "stainTreatment",
+   "maker": "Henkel",
+   "name": "Sard Wonder Soap Stain Remover",
+   "sources": [
+    "http://assets.henkel-lhc.com/au-nz-ingredients/Sard_Ingredient-Lists_2019.pdf"
+   ]
+  },
+  {
+   "brand": "Sheets",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0209",
+   "kind": "detergent",
+   "name": "Sheet Yeah Laundry Detergent Sheets Summer Daze",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0210",
+   "kind": "scentBooster",
+   "name": "Soften In-Wash Scent Booster Beads Tropical Bloom",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0211",
+   "kind": "scentBooster",
+   "name": "Soften In-Wash Scent Booster Beads Blue Blossom",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0212",
+   "kind": "softener",
+   "name": "Soften Fabric Conditioner Lavender Breeze",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0213",
+   "kind": "softener",
+   "name": "Soften Elegant Night Fabric Softener",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0214",
+   "kind": "softener",
+   "name": "Soften Fabric Conditioner Ocean Fresh",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0215",
+   "kind": "softener",
+   "name": "Soften Fabric Conditioner Lavender Hill",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0216",
+   "kind": "softener",
+   "name": "Soften Fabric Conditioner Concentrate Lavender & Magnolia",
+   "sources": []
+  },
+  {
+   "brand": "Soften",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "yes",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0217",
+   "kind": "softener",
+   "name": "Soften Sensitive Fabric Softener",
+   "sources": []
+  },
+  {
+   "brand": "Softly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "yes"
+   },
+   "id": "AU0218",
+   "kind": "detergent",
+   "name": "Softly Delicates Fabric Solution",
+   "sources": [
+    "maker's product name (sold as a wool wash)"
+   ]
+  },
+  {
+   "brand": "Softly",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "yes"
+   },
+   "id": "AU0219",
+   "kind": "detergent",
+   "name": "Softly Woolwash Laundry Wash Eucalyptus",
+   "sources": [
+    "maker's product name (sold as a wool wash)"
+   ]
+  },
+  {
+   "brand": "Strike",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0220",
+   "kind": "chlorineBleach",
+   "name": "Strike Bleach",
+   "sources": [
+    "https://www.woolworths.com.au/shop/productdetails/183940/strike-bleach"
+   ]
+  },
+  {
+   "brand": "Sunlight",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0221",
+   "kind": "stainTreatment",
+   "name": "Sunlight Laundry Soap",
+   "sources": [
+    "https://pental.com.au/?p=5644"
+   ]
+  },
+  {
+   "brand": "Surf",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0222",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "Surf 5-in-1 Laundry Liquid Capsules Detergent Tropical",
+   "sources": []
+  },
+  {
+   "brand": "Surf",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0223",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "Surf 5 In 1 Laundry Detergent Powder Coastal Luxury",
+   "sources": []
+  },
+  {
+   "brand": "Surf",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0224",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "Surf 5 In 1 Laundry Detergent Powder Tropical",
+   "sources": []
+  },
+  {
+   "brand": "Surf",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0225",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "Surf Laundry Liquid Detergent Coastal Luxury",
+   "sources": []
+  },
+  {
+   "brand": "Surf",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0226",
+   "kind": "detergent",
+   "maker": "Unilever",
+   "name": "Surf Laundry Liquid Detergent Tropical",
+   "sources": []
+  },
+  {
+   "brand": "Swirl",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0227",
+   "kind": "scentBooster",
+   "name": "Swirl Laundry Fragrance Booster Spring Blossom",
+   "sources": []
+  },
+  {
+   "brand": "Undo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0228",
+   "kind": "detergent",
+   "name": "Undo This Mess Stain Blaster Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Undo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0229",
+   "kind": "detergent",
+   "name": "Undo This Mess Laundry Detergent Sheets Spring Blossom",
+   "sources": []
+  },
+  {
+   "brand": "Undo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0230",
+   "kind": "detergent",
+   "name": "Undo This Mess Deep Clean Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Undo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0231",
+   "kind": "detergent",
+   "name": "Undo This Mess Gold Standard Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Undo",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0232",
+   "kind": "detergent",
+   "name": "Undo This Mess Super Softener Laundry Liquid",
+   "sources": []
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "no",
+    "oxygenBleach": "yes",
+    "sensitive": "yes",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0233",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Gold 0% Stain Remover Powder",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94",
+    "https://vanishstains.com.au/products/stain-removers/gold-multi-0/"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0234",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Napisan Gold Pro Turbo Colours Stain Remover",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0235",
+   "kind": "stainTreatment",
+   "maker": "Reckitt",
+   "name": "Vanish Degreaser Stain Remover",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94",
+    "https://vanishstains.com.au/products/stain-removers/oxi-action-degreaser-fabric-stain-remover-spray/"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0236",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Gold Stain Remover Gel",
+   "sources": [
+    "https://vanishstains.com.au/products/stain-removers/oxi-advance-multi-power-gel/",
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0237",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Napisan Gold Pro Turbo White Stain Remover",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0238",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Gold Pro Turbo Stain Remover Powder",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0239",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Gold Pro Turbo White Stain Remover Powder",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0240",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Gold Stain Remover Powder",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0241",
+   "kind": "stainTreatment",
+   "maker": "Reckitt",
+   "name": "Vanish Gold Pro White Stain Remover Spray",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0242",
+   "kind": "stainTreatment",
+   "maker": "Reckitt",
+   "name": "Vanish Gold Stain Remover Spray",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94",
+    "https://vanishstains.com.au/products/stain-removers/gold-oxi-action-fabric-stain-remover-spray/"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "no"
+   },
+   "id": "AU0243",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Gold White Stain Remover",
+   "sources": [
+    "https://vanishstains.com.au/products/fabric-whiteners/oxi-advance-crystal-white-powder/",
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "no",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0244",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Napisan Stain Remover",
+   "sources": [
+    "https://vanishstains.com.au/products/stain-removers/oxi-action-stain-remover-powder/"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0245",
+   "kind": "stainTreatment",
+   "maker": "Reckitt",
+   "name": "Vanish Oxi Stain Remover Spray",
+   "sources": [
+    "https://vanishstains.com.au/products/stain-removers/oxi-action-fabric-stain-remover-spray/",
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Vanish",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "yes",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0246",
+   "kind": "booster",
+   "maker": "Reckitt",
+   "name": "Vanish Turbo Stain Remover",
+   "sources": [
+    "https://www.rb-msds.com.au/product/product_display.aspx?intProductID=94"
+   ]
+  },
+  {
+   "brand": "Walch",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0247",
+   "kind": "sanitiser",
+   "name": "Walch Antibacterial Laundry Sanitiser Fresh",
+   "sources": [
+    "https://www.woolworths.com.au/shop/productdetails/909283/walch-antibacterial-laundry-sanitiser-fresh"
+   ]
+  },
+  {
+   "brand": "White",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "yes",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0248",
+   "kind": "chlorineBleach",
+   "name": "White King Bleach Lemon",
+   "sources": [
+    "https://file2.livingstone.com.au/msds/WKBLEACH2.5L.pdf"
+   ]
+  },
+  {
+   "brand": "White",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "yes",
+    "containsSoftener": "unknown",
+    "enzymes": "unknown",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0249",
+   "kind": "chlorineBleach",
+   "name": "White King Premium Bleach Regular",
+   "sources": [
+    "https://file2.livingstone.com.au/msds/WKBLEACH2.5L.pdf"
+   ]
+  },
+  {
+   "brand": "White",
+   "checked": false,
+   "details": {
+    "chlorineBleach": "unknown",
+    "containsSoftener": "unknown",
+    "enzymes": "yes",
+    "opticalBrighteners": "unknown",
+    "oxygenBleach": "unknown",
+    "sensitive": "unknown",
+    "woolSafe": "unknown"
+   },
+   "id": "AU0250",
+   "kind": "stainTreatment",
+   "name": "White King Fabric Stain Lift",
+   "sources": [
+    "https://pental.com.au/?p=3265",
+    "https://www.chemistwarehouse.com.au/buy/81842/white-king-stain-lift-500ml"
+   ]
+  }
+ ],
+ "packs": [
+  {
+   "barcode": "4260608935159",
+   "formulaID": "AU0001",
+   "name": "Arfum 5 In 1 Laundry Capsules Eternal 36 pack",
+   "size": "36 pack"
+  },
+  {
+   "barcode": "4260608935142",
+   "formulaID": "AU0002",
+   "name": "Arfum Laundry Capsules Amore 36 pack",
+   "size": "36 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0003",
+   "name": "Arfum Laundry Detergent Liquid Beautiful Life 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0004",
+   "name": "Arfum Oxi Freshness Laundry Detergent Oud Bergamot 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "4260608931526",
+   "formulaID": "AU0005",
+   "name": "Arfum In Wash Scent Booster Marine Breeze 500g",
+   "size": "500g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0006",
+   "name": "Arfum In Wash Scent Booster Pink Love 500g",
+   "size": "500g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0007",
+   "name": "Arfum Oxi Freshness Laundry Detergent Oud Rose 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "4901301441249",
+   "formulaID": "AU0008",
+   "name": "Biozet Attack Power Capsule Eliminator 8-In-1 Clean 30 pack",
+   "size": "30 pack"
+  },
+  {
+   "barcode": "4901301441256",
+   "formulaID": "AU0009",
+   "name": "Biozet Attack Power Capsule 8-In-1 Clean 30 pack",
+   "size": "30 pack"
+  },
+  {
+   "barcode": "4901301441263",
+   "formulaID": "AU0009",
+   "name": "Biozet Attack Power Capsule 8-In-1 Clean Value 50 pack",
+   "size": "50 pack"
+  },
+  {
+   "barcode": "9556155202000",
+   "formulaID": "AU0010",
+   "name": "Biozet Attack Attack Laundry Liquid Detergent 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "4710363824835",
+   "formulaID": "AU0011",
+   "name": "Biozet Attack Attack Eliminator Liquid Refill 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": "4710363556996",
+   "formulaID": "AU0012",
+   "name": "Biozet Attack Liquid Plus Eliminator 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0012",
+   "name": "Biozet Attack Attack Plus Eliminator 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": "4710363557009",
+   "formulaID": "AU0013",
+   "name": "Biozet Attack Powder Plus Eliminator 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": "4710363961103",
+   "formulaID": "AU0014",
+   "name": "Biozet Attack Attack Front & Top Loader Laundry Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": "4710363777698",
+   "formulaID": "AU0015",
+   "name": "Biozet Attack Attack Front & Top Loader Regular Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0016",
+   "name": "Biozet Attack Attack Plus Stain Power 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "4710363061544",
+   "formulaID": "AU0017",
+   "name": "Biozet Attack Liquid Plus Sensitive 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "4710363527972",
+   "formulaID": "AU0018",
+   "name": "Biozet Attack Liquid Plus Softener 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "4710363961127",
+   "formulaID": "AU0019",
+   "name": "Biozet Attack Powder Plus Softener 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0019",
+   "name": "Biozet Attack Attack Laundry Powder With Softener 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0020",
+   "name": "Biozet Attack Attack Liquid With Softener 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0021",
+   "name": "Bosisto's Sensitive Laundry Capsules 20 pack",
+   "size": "20 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0022",
+   "name": "Bosisto's Power Plus Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0023",
+   "name": "Bosisto's Sensitive Laundry Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0024",
+   "name": "Bosisto's Sensitive Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0025",
+   "name": "Canesten Laundry Sanitiser Ocean Breeze 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0026",
+   "name": "Canesten Laundry Sanitiser Lemon Fresh 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "4057599007107",
+   "formulaID": "AU0027",
+   "name": "Canesten Laundry Hygiene Rinse Lemon 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0028",
+   "name": "Clean Ultimate 3 In 1 Laundry Capsules 36 pack",
+   "size": "36 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0029",
+   "name": "Clean 5 In 1 Laundry Capsules Tropical Bloom 30 pack",
+   "size": "30 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0030",
+   "name": "Clean Oxy Action Stain Remover 750mL",
+   "size": "750mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0031",
+   "name": "Clean Laundry Sanitiser Antibacterial 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0032",
+   "name": "Clean Laundry Liquid Apple Splash 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0033",
+   "name": "Clean Laundry Powder Tropical Bloom 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0034",
+   "name": "Clean Laundry Liquid  Tropical Bloom 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0034",
+   "name": "Clean Laundry Liquid Tropical Bloom 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0035",
+   "name": "Clean Boost Triple Enzyme Power Soaker 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0036",
+   "name": "Clean Ultimate Sensitive Laundry Capsules 36 pack",
+   "size": "36 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0037",
+   "name": "Clean Triple Enzyme Stain Remover Power Soaker 3kg",
+   "size": "3kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0038",
+   "name": "Clean Laundry Liquid Fresh Getaway 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0039",
+   "name": "Clean Laundry Powder Fresh Getaway 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0040",
+   "name": "Clean Laundry Powder Lemon Fresh 4kg",
+   "size": "4kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0041",
+   "name": "Clean Oil & Grime Stain Remover 750mL",
+   "size": "750mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0042",
+   "name": "Clean Ultimate Laundry Liquid Odour Neutraliser 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0043",
+   "name": "Clean Laundry Powder Sensitive 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0044",
+   "name": "Clean Ultimate Stain Remover Spray 500mL",
+   "size": "500mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0045",
+   "name": "Clean Ultimate Laundry Soaker 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0046",
+   "name": "Clean Laundry Soap 4 pack",
+   "size": "4 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0047",
+   "name": "Clean Ultimate Laundry Liquid Tough Stains 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376006641",
+   "formulaID": "AU0048",
+   "name": "Cold Power Laundry Liquid With A Touch Of Fabric Softener 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376008294",
+   "formulaID": "AU0049",
+   "name": "Cold Power Laundry Capsules Advanced Clean 29 pack",
+   "size": "29 pack"
+  },
+  {
+   "barcode": "9350376008300",
+   "formulaID": "AU0049",
+   "name": "Cold Power Laundry Capsules Advanced Clean 46 Pack",
+   "size": "46 Pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0049",
+   "name": "Cold Power Advanced Clean Laundry Capsules 72 pack",
+   "size": "72 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0050",
+   "name": "Cold Power Advanced Clean & Protect Lemon Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376004524",
+   "formulaID": "AU0051",
+   "name": "Cold Power Laundry Powder Advanced Clean 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0051",
+   "name": "Cold Power Advanced Clean Laundry Washing Powder 4kg",
+   "size": "4kg"
+  },
+  {
+   "barcode": "9350376003848",
+   "formulaID": "AU0052",
+   "name": "Cold Power Advanced Clean Laundry Liquid Washing Detergent 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0053",
+   "name": "Cold Power Advanced Clean & Protect Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0053",
+   "name": "Cold Power Advanced Clean & Protect Laundry Liquid 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9350376008263",
+   "formulaID": "AU0054",
+   "name": "Washing liquid capsules",
+   "size": "29 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0055",
+   "name": "Cold Power Extreme Clean Laundry Capsules 46 pack",
+   "size": "46 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0056",
+   "name": "Cold Power Odour Fighter Laundry Capsules 29 pack",
+   "size": "29 pack"
+  },
+  {
+   "barcode": "9350376008270",
+   "formulaID": "AU0056",
+   "name": "Cold Power Odour Fighter Laundry Capsules 46 pack",
+   "size": "46 pack"
+  },
+  {
+   "barcode": "9350376008331",
+   "formulaID": "AU0057",
+   "name": "Cold Power Laundry Capsules Sensitive 29 pack",
+   "size": "29 pack"
+  },
+  {
+   "barcode": "9350376008348",
+   "formulaID": "AU0057",
+   "name": "Cold Power Sensitive Laundry Detergent Capsules 46 pack",
+   "size": "46 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0058",
+   "name": "Cold Power PLUS Extreme Clean Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376006634",
+   "formulaID": "AU0059",
+   "name": "Cold Power Laundry Liquid Extreme Clean 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376003923",
+   "formulaID": "AU0060",
+   "name": "Cold Power Laundry Liquid Sensitive 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0060",
+   "name": "Cold Power Sensitive Clean Laundry Liquid 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0061",
+   "name": "Cold Power PLUS Odour Fighter Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0061",
+   "name": "Cold Power PLUS Odour Fighter Laundry Liquid 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9350376006597",
+   "formulaID": "AU0062",
+   "name": "Cold Power Laundry Liquid Odour Fighter 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376003886",
+   "formulaID": "AU0063",
+   "name": "Cold Power Laundry Liquid Lemon Fresh 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0064",
+   "name": "Cold Power PLUS Fabric Softener Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376004579",
+   "formulaID": "AU0065",
+   "name": "Cold Power Laundry Powder Sensitive 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0066",
+   "name": "Comfort Laundry Fragrance Booster Beads Amazon 425g",
+   "size": "425g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0067",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Amazon 800mL",
+   "size": "800mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0068",
+   "name": "Comfort Laundry Fragrance Booster Beads Paris 200g",
+   "size": "200g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0068",
+   "name": "Comfort Laundry Fragrance Booster Beads Paris 425g",
+   "size": "425g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0069",
+   "name": "Comfort Laundry Fragrance Booster Beads Tahiti 200g",
+   "size": "200g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0069",
+   "name": "Comfort Laundry Fragrance Booster Beads Tahiti 425g",
+   "size": "425g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0070",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Sky Blue 900mL",
+   "size": "900mL"
+  },
+  {
+   "barcode": "9300830090679",
+   "formulaID": "AU0071",
+   "name": "Comfort Laundry Liquid Detergent Floral Oasis 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0072",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Marrakesh 800mL",
+   "size": "800mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0073",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Paris 800mL",
+   "size": "800mL"
+  },
+  {
+   "barcode": "9300830090655",
+   "formulaID": "AU0074",
+   "name": "Comfort Laundry Liquid Detergent Pure 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0075",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Pure 900mL",
+   "size": "900mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0076",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Pure White 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0077",
+   "name": "Comfort Laundry Fabric Conditioner Liquid Tahiti 800mL",
+   "size": "800mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0078",
+   "name": "Cuddly Refresh Fabric Odour Rinse Active Clean 850mL",
+   "size": "850mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0079",
+   "name": "Cuddly Fabric Conditioner Concentrate Antibacterial Care & Protect 900mL",
+   "size": "900mL"
+  },
+  {
+   "barcode": "9300632089376",
+   "formulaID": "AU0080",
+   "name": "Cuddly Ultra Fabric Softener Aroma Intense Rose 850mL",
+   "size": "850mL"
+  },
+  {
+   "barcode": "8850006951460",
+   "formulaID": "AU0081",
+   "name": "Cuddly In Wash Laundry Scent Booster Beads Coco Cuddles 480g",
+   "size": "480g"
+  },
+  {
+   "barcode": "8850006951514",
+   "formulaID": "AU0082",
+   "name": "Cuddly In Wash Laundry Scent Booster Beads Sunshine Fresh 480g",
+   "size": "480g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0083",
+   "name": "Cuddly Fabric Conditioner Concentrate Japanese Cherry Blossom 900mL",
+   "size": "900mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0084",
+   "name": "Cuddly Fabric Conditioner Concentrate Complete Care Ocean Wave 850mL",
+   "size": "850mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0085",
+   "name": "Cuddly Fabric Conditioner Concentrate Complete Care Wild Rose 850mL",
+   "size": "850mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0086",
+   "name": "Cuddly Fabric Conditioner Concentrate Refill Sachet Classic Fresh 300mL",
+   "size": "300mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0087",
+   "name": "Cuddly Fabric Conditioner Concentrate White Lily & French Vanilla 900mL",
+   "size": "900mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0088",
+   "name": "Cuddly Refresh Fabric Odour Rinse Ocean Fresh 850mL",
+   "size": "850mL"
+  },
+  {
+   "barcode": "9300632072736",
+   "formulaID": "AU0089",
+   "name": "Cuddly Ultra Fabric Softener Sunshine Fresh 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0089",
+   "name": "Cuddly Fabric Conditioner Sunshine Fresh 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300632072750",
+   "formulaID": "AU0090",
+   "name": "Cuddly Ultra Fabric Softener Sensitive 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0090",
+   "name": "Cuddly Fabric Conditioner Concentrate Sensitive 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0091",
+   "name": "Dr Beckmann Glowhite Ultra 40g x 2 pack",
+   "size": "40g"
+  },
+  {
+   "barcode": "9350376008140",
+   "formulaID": "AU0092",
+   "name": "Dynamo Professional Laundry Capsules 7 In 1 Action 29 pack",
+   "size": "29 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0092",
+   "name": "Dynamo Professional 7-in-1 Action Deep Clean Laundry Capsules 48 pack",
+   "size": "48 pack"
+  },
+  {
+   "barcode": "9350376006702",
+   "formulaID": "AU0093",
+   "name": "Dynamo Professional Laundry Liquid 7 In 1 Action 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0093",
+   "name": "Dynamo Professional Laundry Liquid 7 In 1 Action 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9350376008157",
+   "formulaID": "AU0094",
+   "name": "Dynamo Professional 7 IN 1 Laundry Discs 48 Pack",
+   "size": "48 Pack"
+  },
+  {
+   "barcode": "9350376008188",
+   "formulaID": "AU0095",
+   "name": "Dynamo Professional Laundry Capsules Oxi 29 pack",
+   "size": "29 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0095",
+   "name": "Dynamo Professional Oxi Deep Clean Laundry Capsules 48 pack",
+   "size": "48 pack"
+  },
+  {
+   "barcode": "9350376008164",
+   "formulaID": "AU0096",
+   "name": "Dynamo Professional Laundry Capsules Odour Eliminator 29 pack",
+   "size": "29 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0097",
+   "name": "Dynamo Professional Odour Eliminator Deep Clean Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376006719",
+   "formulaID": "AU0097",
+   "name": "Dynamo Professional Odour Eliminating Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0098",
+   "name": "Dynamo Professional Oxiplus Deep Clean Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376006535",
+   "formulaID": "AU0099",
+   "name": "Dynamo Professional Laundry Liquid Clean & Fresh Machine 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376006726",
+   "formulaID": "AU0100",
+   "name": "Dynamo Professional Laundry Liquid Oxi Plus 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9310692122012",
+   "formulaID": "AU0101",
+   "name": "Earth Choice Front Loader Liquid 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0102",
+   "name": "Earth Choice Front Loader Laundry Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0103",
+   "name": "Earth Choice Top & Front Loader 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0103",
+   "name": "Earth Choice Top & Front Loader Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9310692161448",
+   "formulaID": "AU0103",
+   "name": "Earth Choice Top & Front Loader Liquid 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9310692004448",
+   "formulaID": "AU0103",
+   "name": "Earth Choice Top & Front Loader Liquid 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0104",
+   "name": "Earth Choice Wild Orchid & Magnolia Fabric Softener 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0104",
+   "name": "Earth Choice Fabric Softener 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0105",
+   "name": "Earth Choice Wool Wash 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": "9310692123118",
+   "formulaID": "AU0106",
+   "name": "Wool & Delicates Essentials Eucalyptus Fresh",
+   "size": "1 L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0107",
+   "name": "Earth Rescue Laundry Detergent Sheets Fresh Linen 70 pack",
+   "size": "70 pack"
+  },
+  {
+   "barcode": "9350376007051",
+   "formulaID": "AU0108",
+   "name": "Earthwise 3 In 1 Laundry Capsules Orange & Eucalyptus 26 pack",
+   "size": "26 pack"
+  },
+  {
+   "barcode": "9350376007044",
+   "formulaID": "AU0109",
+   "name": "Earthwise Laundry Liquid Orange & Eucalyptus 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0109",
+   "name": "Earthwise Orange & Eucalyptus Laundry Liquid 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0110",
+   "name": "Earthwise Frangipani Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9350376007075",
+   "formulaID": "AU0111",
+   "name": "Earthwise Laundry Liquid Sensitive 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9420015017496",
+   "formulaID": "AU0112",
+   "name": "Ecostore Laundry Capsules Wild Lily & Jasmine 26 pack",
+   "size": "26 pack"
+  },
+  {
+   "barcode": "9420015000894",
+   "formulaID": "AU0113",
+   "name": "Ecostore Ultrapower Laundry Liquid Detergent Citrus Fresh 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9420015000139",
+   "formulaID": "AU0114",
+   "name": "Ecostore Laundry Liquid Eucalyptus 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0115",
+   "name": "Ecostore Ultra Sensitive Fragrance Free Laundry Liquid 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": "9420015010442",
+   "formulaID": "AU0116",
+   "name": "Ecostore Laundry Liquid Geranium & Orange 2l",
+   "size": "2l"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0117",
+   "name": "Ecostore Laundry Powder Lemon 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0118",
+   "name": "Fab Gold Absolute Laundry Liquid 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0118",
+   "name": "Fab Gold Absolute Laundry Liquid 3.6L",
+   "size": "3.6L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0119",
+   "name": "Fab Gold Absolute Laundry Washing Powder 3.8kg",
+   "size": "3.8kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0120",
+   "name": "Fab Fresh Blossom Triple Capsules 72 pack",
+   "size": "72 pack"
+  },
+  {
+   "barcode": "9350376003046",
+   "formulaID": "AU0121",
+   "name": "Fab Laundry Liquid Fresh Blossoms 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0122",
+   "name": "Fab Fresh Blossoms Laundry Washing Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0123",
+   "name": "Fab Spice Desire Laundry Capsules 30 pack",
+   "size": "30 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0124",
+   "name": "Fab Intense Fresh Odour Control Laundry Liquid 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0125",
+   "name": "Fab Fresh Frangipani Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0125",
+   "name": "Fab Fresh Frangipani Laundry Liquid 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0126",
+   "name": "Fab Fresh Frangipani Laundry Washing Powder 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0126",
+   "name": "Fab Fresh Frangipani Laundry Washing Powder 4kg",
+   "size": "4kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0127",
+   "name": "Fab Sublime Velvet Laundry Washing Powder 1.8kg",
+   "size": "1.8kg"
+  },
+  {
+   "barcode": "8850006948149",
+   "formulaID": "AU0128",
+   "name": "Fluffy In Wash Laundry Scent Booster Beads Spice Allure 500g",
+   "size": "500g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0129",
+   "name": "Fluffy Fabric Conditioner Concentrate Spice Allure 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0129",
+   "name": "Fluffy Fabric Conditioner Concentrate Spice Allure 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0129",
+   "name": "Fluffy Fabric Conditioner Concentrate Spice Allure 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0129",
+   "name": "Fluffy Fabric Conditioner Concentrate Spice Allure 500mL",
+   "size": "500mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0130",
+   "name": "Fluffy In Wash Laundry Booster Beads Blue Amber & Bergamot 480g",
+   "size": "480g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0131",
+   "name": "Fluffy Fabric Conditioner Concentrate Blue Amber & Bergamot 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0132",
+   "name": "Fluffy In-Wash Laundry Scent Booster Beads Cloud Nine 250g",
+   "size": "250g"
+  },
+  {
+   "barcode": "8850006948132",
+   "formulaID": "AU0132",
+   "name": "Fluffy In Wash Laundry Scent Booster Beads Cloud Nine 500g",
+   "size": "500g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0133",
+   "name": "Fluffy In Wash Laundry Booster Beads Sandalwood & Coconut 480g",
+   "size": "480g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0134",
+   "name": "Fluffy Fabric Conditioner Concentrate Summer Breeze 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0134",
+   "name": "Fluffy Fabric Conditioner Refill Sachet Summer Breeze 250mL",
+   "size": "250mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0134",
+   "name": "Fluffy Fabric Conditioner Summer Breeze 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0135",
+   "name": "Fluffy Fabric Conditioner Concentrate Sandalwood & Coconut 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": "8850006931691",
+   "formulaID": "AU0136",
+   "name": "Fluffy Fabric Softener Concentrate Vanilla & Coconut 1.9L",
+   "size": "1.9L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0136",
+   "name": "Fluffy Fabric Conditioner Concentrate Vanilla & Coconut 900mL",
+   "size": "900mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0137",
+   "name": "Fluffy Fabric Softener Dryer Sheets F/Flowers 40 pack",
+   "size": "40 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0138",
+   "name": "Fluffy Fabric Conditioner Concentrate Lotus & Sea Minerals 900mL",
+   "size": "900mL"
+  },
+  {
+   "barcode": "9350376000786",
+   "formulaID": "AU0139",
+   "name": "Super Power Stain Remover Soaker",
+   "size": "1.8 kg"
+  },
+  {
+   "barcode": "9350376005569",
+   "formulaID": "AU0140",
+   "name": "Super Power Stain Remover Spray",
+   "size": "420 mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0141",
+   "name": "Huggie Fabric Softener Classic Blue 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0142",
+   "name": "Ka Pod 4 In 1 Anti Dust Mites Laundry Capsules 45 pack",
+   "size": "45 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0143",
+   "name": "Ka Pod 4 In 1 Antibacterial Laundry Capsules 45 pack",
+   "size": "45 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0144",
+   "name": "Lectric Inwash & Soaker Washing Soda 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": "9361110010206",
+   "formulaID": "AU0145",
+   "name": "Lucent Globe Laundry Detergent Sheets Ocean Breeze 35 pack",
+   "size": "35 pack"
+  },
+  {
+   "barcode": "9361110000719",
+   "formulaID": "AU0146",
+   "name": "Lucent Globe Laundry Detergent Sheets Strawberries & Cream 35 pack",
+   "size": "35 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0147",
+   "name": "Lucent Globe Laundry Detergent Sheets Vanilla Lavender 35 pack",
+   "size": "35 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0148",
+   "name": "Magic Stain Remover 250mL",
+   "size": "250mL"
+  },
+  {
+   "barcode": "9300830086412",
+   "formulaID": "AU0149",
+   "name": "OMO Expert Laundry Capsules 3 In 1 Odour Eliminator 28 pack",
+   "size": "28 pack"
+  },
+  {
+   "barcode": "9300830086405",
+   "formulaID": "AU0150",
+   "name": "OMO Ultimate Sensitive 3in1 Laundry Detergent Capsules 28 Pack",
+   "size": "28 Pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0151",
+   "name": "OMO Ultimate Laundry Liquid Capsules Detergent 17 pack",
+   "size": "17 pack"
+  },
+  {
+   "barcode": "6902088941845",
+   "formulaID": "AU0151",
+   "name": "OMO Ultimate 3 in 1 Laundry Detergent Capsules 28 Pack",
+   "size": "28 Pack"
+  },
+  {
+   "barcode": "9300830070459",
+   "formulaID": "AU0152",
+   "name": "OMO Expert Odour Eliminator Laundry Liquid Detergent 40 Wash 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0153",
+   "name": "OMO Active Clean Laundry Liquid Capsules Detergent 17 pack",
+   "size": "17 pack"
+  },
+  {
+   "barcode": "9300830070022",
+   "formulaID": "AU0153",
+   "name": "OMO Active Clean Laundry Liquid Capsules Detergent 28 pack",
+   "size": "28 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0153",
+   "name": "OMO Active Clean Laundry Liquid Capsules Detergent 50 pack",
+   "size": "50 pack"
+  },
+  {
+   "barcode": "9300830037070",
+   "formulaID": "AU0154",
+   "name": "OMO Active Clean Laundry Liquid Detergent 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0154",
+   "name": "OMO Active Clean Laundry Liquid Detergent 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9300830033959",
+   "formulaID": "AU0155",
+   "name": "OMO Active Clean Laundry Powder Detergent 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0156",
+   "name": "OMO Touch Of Comfort Laundry Liquid Capsules Detergent 28 pack",
+   "size": "28 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0156",
+   "name": "OMO Touch Of Comfort Laundry Liquid Capsules Detergent 50 pack",
+   "size": "50 pack"
+  },
+  {
+   "barcode": "9300830070039",
+   "formulaID": "AU0157",
+   "name": "OMO Sensitive Laundry Liquid Capsules Detergent 28 pack",
+   "size": "28 pack"
+  },
+  {
+   "barcode": "6902088978223",
+   "formulaID": "AU0158",
+   "name": "OMO Expert Wonder Wash Laundry Liquid Speed Clean 1.18L",
+   "size": "1.18L"
+  },
+  {
+   "barcode": "6902088978247",
+   "formulaID": "AU0158",
+   "name": "OMO Expert Wonder Wash Laundry Liquid Detergent Speed Clean 1.94L",
+   "size": "1.94L"
+  },
+  {
+   "barcode": "9300830041596",
+   "formulaID": "AU0159",
+   "name": "OMO Touch Of Comfort Laundry Liquid Detergent 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0160",
+   "name": "OMO Expert Wonder Wash Laundry Detergent Dazzling White 1.18L",
+   "size": "1.18L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0160",
+   "name": "OMO Expert Wonder Wash Laundry Detergent Dazzling White 1.94L",
+   "size": "1.94L"
+  },
+  {
+   "barcode": "6902088978230",
+   "formulaID": "AU0161",
+   "name": "OMO Expert Wonder Wash Laundry Liquid Odour Refresh 1.18L",
+   "size": "1.18L"
+  },
+  {
+   "barcode": "6902088978254",
+   "formulaID": "AU0161",
+   "name": "OMO Expert Wonder Wash Laundry Liquid Detergent Odour Refresh 1.94L",
+   "size": "1.94L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0162",
+   "name": "OMO Expert Wonder Wash Liquid Sensitive 1.18L",
+   "size": "1.18L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0162",
+   "name": "OMO Expert Wonder Wash Liquid Sensitive 1.94L",
+   "size": "1.94L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0163",
+   "name": "OMO Scents Laundry Liquid Floral Top Loader Floral 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0164",
+   "name": "OMO Scents Laundry Liquid Tropical Moment 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0165",
+   "name": "OMO Sensitive Laundry Detergent Powder 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": "9300830034017",
+   "formulaID": "AU0165",
+   "name": "OMO Sensitive Laundry Powder Detergent 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0165",
+   "name": "OMO Sensitive Laundry Detergent Powder 5kg",
+   "size": "5kg"
+  },
+  {
+   "barcode": "8934868164586",
+   "formulaID": "AU0166",
+   "name": "OMO Ultimate Laundry Detergent Washing Powder 2Kg",
+   "size": "2Kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0166",
+   "name": "OMO Ultimate Laundry Detergent Powder 5kg",
+   "size": "5kg"
+  },
+  {
+   "barcode": "9300830037179",
+   "formulaID": "AU0167",
+   "name": "OMO Sensitive Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0167",
+   "name": "OMO Sensitive Laundry Liquid Detergent 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9300830070428",
+   "formulaID": "AU0168",
+   "name": "OMO Ultimate Laundry Liquid Detergent Sensitive 40 Washes 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0168",
+   "name": "OMO Ultimate Sensitive Laundry Liquid Detergent 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9300830070411",
+   "formulaID": "AU0169",
+   "name": "OMO Ultimate Laundry Liquid Detergent 40 Washes 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0169",
+   "name": "OMO Ultimate Liquid Laundry Detergent 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": "9300701128227",
+   "formulaID": "AU0170",
+   "name": "Pine O Cleen Laundry Sanitiser Odour Active 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300701128234",
+   "formulaID": "AU0171",
+   "name": "Pine O Cleen Laundry Sanitiser Fresh Cotton 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300701545925",
+   "formulaID": "AU0172",
+   "name": "Pine O Cleen Platinum Laundry Sanitiser Floral 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300701545932",
+   "formulaID": "AU0173",
+   "name": "Pine O Cleen Platinum Laundry Sanitiser Fresh 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300701066659",
+   "formulaID": "AU0174",
+   "name": "Preen Oxi Action Gold Ultra Power Stain Remover Spray",
+   "size": "450 mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0175",
+   "name": "Purity Sensitive Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0175",
+   "name": "Purity Laundry Liquid Sensitive 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0176",
+   "name": "Purity Sensitive Fabric Softener 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300615092980",
+   "formulaID": "AU0177",
+   "name": "All-in-One Mixed Colours Laundry Liquid",
+   "size": "2 L"
+  },
+  {
+   "barcode": "9300615004013",
+   "formulaID": "AU0178",
+   "name": "Radiant Laundry Capsules Active Clean 28 pack",
+   "size": "28 pack"
+  },
+  {
+   "barcode": "9300615013510",
+   "formulaID": "AU0178",
+   "name": "Radiant Active Clean Laundry Capsules 3-In-1 Washing Detergent 45 pack",
+   "size": "45 pack"
+  },
+  {
+   "barcode": "9300615038377",
+   "formulaID": "AU0179",
+   "name": "Radiant Laundry Capsules 3 In 1 Mixed Colours 28 Pack",
+   "size": "28 Pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0179",
+   "name": "Radiant Mixed Colour Laundry Capsules 28 pack",
+   "size": "28 pack"
+  },
+  {
+   "barcode": "9300615093581",
+   "formulaID": "AU0180",
+   "name": "Radiant Advanced+ Cleans & Softens 5- In-1 Laundry Detergent Powder 1.8kg",
+   "size": "1.8kg"
+  },
+  {
+   "barcode": "9300615092560",
+   "formulaID": "AU0181",
+   "name": "Radiant Advanced+ Cleans & Softens 5- In-1 Laundry Liquid Detergent 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0182",
+   "name": "Radiant Advanced Odour Eliminator 6-In-1 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": "9300615003979",
+   "formulaID": "AU0183",
+   "name": "Radiant Advanced+ Cold Water 6-in-1 Laundry Liquid Detergent 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0184",
+   "name": "Radiant Advanced Stain Lifter Capsules 45 pack",
+   "size": "45 pack"
+  },
+  {
+   "barcode": "9300615093550",
+   "formulaID": "AU0185",
+   "name": "Radiant Advanced+ Ultra Power Laundry Detergent Washing Powder 1.8kg",
+   "size": "1.8kg"
+  },
+  {
+   "barcode": "9300615092461",
+   "formulaID": "AU0186",
+   "name": "Radiant Advanced+ Ultra Power Laundry Liquid Detergent 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": "9300615092799",
+   "formulaID": "AU0187",
+   "name": "Radiant Laundry Powder All-in-one Mixed Colours 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": "9300615412900",
+   "formulaID": "AU0188",
+   "name": "Radiant Blacks & Darks Laundry Liquid Detergent Black Wash 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": "9300615092812",
+   "formulaID": "AU0189",
+   "name": "Radiant Laundry Powder Brightens Whites Or Colours 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0189",
+   "name": "Radiant Whites Or Colours Laundry Detergent Washing Powder 4kg",
+   "size": "4kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0190",
+   "name": "Radiant Mixed Colours Laundry Liquid Detergent 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300615027050",
+   "formulaID": "AU0191",
+   "name": "Radiant Whites & Colours Laundry Liquid Refill 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0191",
+   "name": "Radiant Whites Or Colours Laundry Liquid Detergent Washing 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0192",
+   "name": "Resolv Laundry In-Wash Scent Booster 200g",
+   "size": "200g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0193",
+   "name": "Resolv Laundry Detergent Sheets Fresh Ocean 60 pack",
+   "size": "60 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0194",
+   "name": "Restor Concentrated Laundry Detergent Sheets Fresh Linen 60 pack",
+   "size": "60 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0195",
+   "name": "Restor Sensitive Pre-Measured Laundry Detergent Sheets 60 pack",
+   "size": "60 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0196",
+   "name": "Restor Concentrated Laundry Detergent Sheets Tropical 60 pack",
+   "size": "60 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0197",
+   "name": "Sard Oils & Grime Expert Action Stain Remover Spray 420mL",
+   "size": "420mL"
+  },
+  {
+   "barcode": "9350376007488",
+   "formulaID": "AU0198",
+   "name": "Sard Antibacterial Laundry Sanitiser 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0199",
+   "name": "Sard Whiter & Brighter Stain Remover Powder 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0199",
+   "name": "Sard Whiter & Brighter Stain Remover Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0200",
+   "name": "Sard Colour Catcher Laundry Protection Sheets 22 pack",
+   "size": "22 pack"
+  },
+  {
+   "barcode": "9350376005583",
+   "formulaID": "AU0201",
+   "name": "Sard Oil & Grime Stain Remover 420mL",
+   "size": "420mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0202",
+   "name": "Sard Super Power Stain Remover Powder 1.8kg",
+   "size": "1.8kg"
+  },
+  {
+   "barcode": "9350376002223",
+   "formulaID": "AU0202",
+   "name": "Sard Super Power Stain Remover Powder Soaker 900g",
+   "size": "900g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0203",
+   "name": "Sard Power Stain Remover Powder 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0204",
+   "name": "Sard Power Stain Remover Spray 450mL",
+   "size": "450mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0205",
+   "name": "Sard Super Power Stain Remover Spray 420mL",
+   "size": "420mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0205",
+   "name": "Sard Super Power Stain Remover Spray Refill 420mL",
+   "size": "420mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0206",
+   "name": "Sard Power Stain Remover Stick 100g",
+   "size": "100g"
+  },
+  {
+   "barcode": "9350376005576",
+   "formulaID": "AU0207",
+   "name": "Sard Power Spray 450mL",
+   "size": "450mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0208",
+   "name": "Sard Wonder Soap Stain Remover 120g",
+   "size": "120g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0209",
+   "name": "Sheet Yeah Laundry Detergent Sheets Summer Daze 100 pack",
+   "size": "100 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0210",
+   "name": "Soften In-Wash Scent Booster Beads Tropical Bloom 200g",
+   "size": "200g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0211",
+   "name": "Soften In-Wash Scent Booster Beads Blue Blossom 200g",
+   "size": "200g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0212",
+   "name": "Soften Fabric Conditioner Lavender Breeze 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0213",
+   "name": "Soften Elegant Night Fabric Softener 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0214",
+   "name": "Soften Fabric Conditioner Ocean Fresh 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300633566289",
+   "formulaID": "AU0215",
+   "name": "Fabric Conditioner Lavender Hill",
+   "size": "2 L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0216",
+   "name": "Soften Fabric Conditioner Concentrate Lavender & Magnolia 250mL",
+   "size": "250mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0217",
+   "name": "Soften Sensitive Fabric Softener 1L",
+   "size": "1L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0218",
+   "name": "Softly Delicates Fabric Solution 1.25L",
+   "size": "1.25L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0219",
+   "name": "Softly Woolwash Laundry Wash Eucalyptus 1.25L",
+   "size": "1.25L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0220",
+   "name": "Strike Bleach 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0221",
+   "name": "Sunlight Laundry Soap 500g",
+   "size": "500g"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0222",
+   "name": "Surf 5-in-1 Laundry Liquid Capsules Detergent Tropical 30 pack",
+   "size": "30 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0222",
+   "name": "Surf 5-in-1 Laundry Liquid Capsules Detergent Tropical 50 pack",
+   "size": "50 pack"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0223",
+   "name": "Surf 5 In 1 Laundry Detergent Powder Coastal Luxury 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0224",
+   "name": "Surf 5-In-1 Laundry Detergent Powder Tropical 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0224",
+   "name": "Surf 5 In 1 Laundry Detergent Powder Tropical 4kg",
+   "size": "4kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0225",
+   "name": "Surf Laundry Liquid Detergent Coastal Luxury 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0226",
+   "name": "Surf Laundry Liquid Detergent Tropical 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0226",
+   "name": "Surf Laundry Liquid Detergent Tropical 4L",
+   "size": "4L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0227",
+   "name": "Swirl Laundry Fragrance Booster Spring Blossom 350g",
+   "size": "350g"
+  },
+  {
+   "barcode": "9310692602422",
+   "formulaID": "AU0228",
+   "name": "Undo This Mess Stain Blaster Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9310692602866",
+   "formulaID": "AU0229",
+   "name": "Undo This Mess Laundry Detergent Sheets Spring Blossom 60 pack",
+   "size": "60 pack"
+  },
+  {
+   "barcode": "0342692602125",
+   "formulaID": "AU0230",
+   "name": "Undo This Mess Deep Clean Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9310692602729",
+   "formulaID": "AU0231",
+   "name": "Undo This Mess Gold Standard Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "5376306353283",
+   "formulaID": "AU0232",
+   "name": "Undo This Mess Super Softener Laundry Liquid",
+   "size": "2 Liter"
+  },
+  {
+   "barcode": "9310692602521",
+   "formulaID": "AU0232",
+   "name": "Undo This Mess Super Softener Laundry Liquid 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300701159177",
+   "formulaID": "AU0233",
+   "name": "Vanish Gold 0% Stain Remover Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": "9300701837631",
+   "formulaID": "AU0234",
+   "name": "Vanish Napisan Gold Pro Turbo Colours Stain Remover 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": "9300701837648",
+   "formulaID": "AU0234",
+   "name": "Vanish Napisan Gold Pro Turbo Colours Stain Remover 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0235",
+   "name": "Vanish Degreaser Stain Remover 500mL",
+   "size": "500mL"
+  },
+  {
+   "barcode": "9300701503420",
+   "formulaID": "AU0236",
+   "name": "Vanish Gold Stain Remover Gel 2L",
+   "size": "2L"
+  },
+  {
+   "barcode": "9300701837624",
+   "formulaID": "AU0237",
+   "name": "Vanish Napisan Gold Pro Turbo White Stain Remover 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": "9300701837617",
+   "formulaID": "AU0237",
+   "name": "Vanish Napisan Gold Pro Turbo White Stain Remover 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0238",
+   "name": "Vanish Gold Pro Turbo Stain Remover Powder 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0239",
+   "name": "Vanish Gold Pro Turbo White Stain Remover Powder 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0239",
+   "name": "Vanish Gold Pro Turbo White Stain Remover Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0240",
+   "name": "Vanish Gold Stain Remover Powder 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": "9300701124410",
+   "formulaID": "AU0240",
+   "name": "Vanish Gold Stain Remover Powder 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": "9300701124427",
+   "formulaID": "AU0240",
+   "name": "Vanish Gold Stain Remover Powder 3kg",
+   "size": "3kg"
+  },
+  {
+   "barcode": "9300701066635",
+   "formulaID": "AU0241",
+   "name": "Vanish Gold Pro White Stain Remover Spray 450mL",
+   "size": "450mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0242",
+   "name": "Vanish Gold Stain Remover Spray 450mL",
+   "size": "450mL"
+  },
+  {
+   "barcode": "9300701124441",
+   "formulaID": "AU0243",
+   "name": "Vanish Gold White Stain Remover 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0244",
+   "name": "Vanish Napisan Stain Remover 1kg",
+   "size": "1kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0244",
+   "name": "Vanish Napisan Stain Remover 2kg",
+   "size": "2kg"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0245",
+   "name": "Vanish Oxi Stain Remover Spray 500mL",
+   "size": "500mL"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0246",
+   "name": "Vanish Turbo Stain Remover 3kg",
+   "size": "3kg"
+  },
+  {
+   "barcode": "8885010232861",
+   "formulaID": "AU0247",
+   "name": "Walch Antibacterial Laundry Sanitiser Fresh 1.8L",
+   "size": "1.8L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0248",
+   "name": "White King Bleach Lemon 1.25L",
+   "size": "1.25L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0248",
+   "name": "White King Premium Bleach Lemon 2.5L",
+   "size": "2.5L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0249",
+   "name": "White King Premium Bleach Regular 2.5L",
+   "size": "2.5L"
+  },
+  {
+   "barcode": null,
+   "formulaID": "AU0250",
+   "name": "White King Fabric Stain Lift 500mL",
+   "size": "500mL"
+  }
+ ],
+ "version": "2026-11-19"
+}
