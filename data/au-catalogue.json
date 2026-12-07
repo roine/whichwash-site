@@ -996,9 +996,7 @@
    "kind": "detergent",
    "maker": "Henkel",
    "name": "Cold Power Extreme Clean Laundry Capsules",
-   "sources": [
-    "https://www.woolworths.com.au/shop/productdetails/6081230/cold-power-extreme-clean-laundry-capsules"
-   ]
+   "sources": []
   },
   {
    "brand": "Cold Power",
@@ -1016,9 +1014,7 @@
    "kind": "detergent",
    "maker": "Henkel",
    "name": "Cold Power Odour Fighter Laundry Capsules",
-   "sources": [
-    "https://www.woolworths.com.au/shop/productdetails/6027825/cold-power-odour-fighter-laundry-capsules"
-   ]
+   "sources": []
   },
   {
    "brand": "Cold Power",
@@ -1648,9 +1644,7 @@
    "id": "AU0091",
    "kind": "booster",
    "name": "Dr Beckmann Glowhite Ultra x",
-   "sources": [
-    "https://www.woolworths.com.au/shop/productdetails/655411/dr-beckmann-glowhite-ultra"
-   ]
+   "sources": []
   },
   {
    "brand": "Dynamo",
@@ -4043,9 +4037,7 @@
    "id": "AU0220",
    "kind": "chlorineBleach",
    "name": "Strike Bleach",
-   "sources": [
-    "https://www.woolworths.com.au/shop/productdetails/183940/strike-bleach"
-   ]
+   "sources": []
   },
   {
    "brand": "Sunlight",
@@ -4559,9 +4551,7 @@
    "id": "AU0247",
    "kind": "sanitiser",
    "name": "Walch Antibacterial Laundry Sanitiser Fresh",
-   "sources": [
-    "https://www.woolworths.com.au/shop/productdetails/909283/walch-antibacterial-laundry-sanitiser-fresh"
-   ]
+   "sources": []
   },
   {
    "brand": "White",
@@ -6538,5 +6528,5 @@
    "size": "500mL"
   }
  ],
- "version": "2026-11-19"
+ "version": "2026-12-07"
 }
